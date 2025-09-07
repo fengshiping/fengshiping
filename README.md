@@ -1,16 +1,22 @@
-## Hi there 👋
+| 这个作业属于哪个课程 | <https://edu.cnblogs.com/campus/gdgy/Class34Grade23ComputerScience> |
 
-<!--
-**fengshiping/fengshiping** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| 这个作业要求在哪里| <https://edu.cnblogs.com/campus/gdgy/Class34Grade23ComputerScience/homework/13478> |
 
-Here are some ideas to get you started:
+| 这个作业的目标 | <学习和使用博客园和GitHub> |
+## 一、自我介绍
+大家好，我是计科3班的冯诗萍，来自广东茂名。
+我性格内敛，不太爱说话。不过我喜欢打羽毛球，偶尔也会去跑跑步，有兴趣打羽毛球的可以约，不过本人打球有点菜，见谅见谅哈！
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 二、阅读教材后的五个问题
+
+1.如何平衡功能开发与安全需求？
+2.软件工程导论教材的核心目标是什么？
+3.学习软件工程需要掌握什么技术？
+4.软件工程导论教材的核心目标是什么？
+5.如何处理软件测试的理论与实践？
+
+## 三、我想获得的收获
+1.学会如何从头开始做一个项目
+2.学会如何跟团队分工协作，如何分配工作任务
+3.掌握做一个项目的所涉及的技术
+4.明确自己擅长和爱好的技术方向
